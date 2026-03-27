@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Minha Loja</title>
+</head>
+<body style="background-color:black;color:white; font-family:Arial;" >
+    
+        <h1>produtos</h1>
+
+        <hr>
+
+        <h2>Joos disponiveis em oferta</h2>
+
+        <ul>
+            <li>GTA V R$ 40</li>
+            <li>FIFA 2024 R$ 50</li>
+            <li>Call of Duty: Modern Warfare II R$ 60</li>
+            <li>Cyberpunk 2077 R$ 70</li>
+            <li>The Witcher 3: Wild Hunt R$ 80</li>
+     </ul>
+     </body>
+     </html>    
